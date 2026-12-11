@@ -37,8 +37,8 @@
 
 Quando você pergunta ao Claude **quando um time joga** a Superliga, a skill entra em ação e:
 
-- 🔎 **Busca na web** a tabela da temporada atual, com consultas refinadas por naipe, time e temporada.
-- ✅ **Confere em duas fontes**: a oficial (CBV) e um portal esportivo (ge). Se elas discordarem, mostra a da CBV e avisa.
+- 🔎 **Busca na web** a tabela da temporada atual, com consultas refinadas por naipe (Masculino ou Feminino), time e temporada.
+- ✅ **Confere em duas fontes**: a oficial (CBV) e um portal esportivo (ge). Se elas discordarem, mostra a da CBV e avisa, porque a da CBV é considerada a oficial já que a entidade é quem comanda a modalidade no país.
 - 🏆 **Indica a fase do campeonato**: classificatória ou playoffs (quartas, semifinal, final), com aviso sobre possível jogo 3.
 - 📺 **Descobre onde assistir**, sem chutar o canal, porque as transmissões mudam a cada temporada.
 - 🕐 **Mostra o horário de Brasília**, com cuidado extra para cidades em outro fuso, como Manaus.
@@ -67,7 +67,7 @@ As skills ficam em uma pasta `skills`. Escolha onde instalar:
 
 | Escopo | Pasta | Quem usa |
 |--------|-------|----------|
-| Pessoal | `~/.claude/skills/` | Você, em todos os projetos |
+| Pessoal | `~/.claude/skills/` | Fica visível em todos os projetos |
 | Projeto | `.claude/skills/` (na raiz do projeto) | Todos que clonarem o projeto |
 
 **Instalação pessoal:**
@@ -169,7 +169,7 @@ agenda-da-superliga/
   <tr>
     <td>
       <strong>Alan Alencar</strong><br/>
-      🐙 <a href="https://github.com/AlanAlencar">@AlanAlencar</a><br/>
+      👽 <a href="https://github.com/AlanAlencar">@AlanAlencar</a><br/>
       ✉️ <a href="mailto:alanalencar@me.com">alanalencar@me.com</a>
     </td>
   </tr>
@@ -181,7 +181,7 @@ Encontrou um jogo errado, uma fonte melhor ou tem uma ideia de melhoria? Mande u
 
 <div align="center">
 
-Feito com 🏐 e ☕ por **Alan Alencar**
+Feito com 🏐 e 🧠 por **Alan Alencar**
 
 <sub>Esta skill não tem vínculo com a CBV, o ge ou as emissoras citadas. As informações vêm de fontes públicas e podem mudar.</sub>
 
